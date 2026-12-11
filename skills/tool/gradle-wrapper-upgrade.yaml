@@ -1,0 +1,20 @@
+name: Gradle Wrapper Upgrade
+description: >-
+  Upgrades an existing Gradle wrapper, pins the distribution checksum,
+  verifies the result, and restores the previous wrapper if the build no
+  longer configures.
+repo: gradle/gradle-skills
+skill_path: "skills/gradle-wrapper-upgrade/SKILL.md"
+category: tool
+tools:
+  - claude
+  - cursor
+languages:
+  - kotlin
+  - java
+trust: community
+author: Gradle
+tags:
+  - build
+  - gradle
+  - wrapper

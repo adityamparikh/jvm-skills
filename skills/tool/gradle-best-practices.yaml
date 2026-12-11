@@ -1,0 +1,21 @@
+name: Gradle Best Practices
+description: >-
+  Audits a Gradle build against Gradle's official best practices and writes a
+  prioritized report, with each finding linked to the relevant docs section.
+  Audit mode reports and offers fixes; Apply mode proposes and makes the
+  changes, highest priority first.
+repo: gradle/gradle-skills
+skill_path: "skills/gradle-best-practices/SKILL.md"
+category: tool
+tools:
+  - claude
+  - cursor
+languages:
+  - kotlin
+  - java
+trust: community
+author: Gradle
+tags:
+  - build
+  - gradle
+  - best-practices
